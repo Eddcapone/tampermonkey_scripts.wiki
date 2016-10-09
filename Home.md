@@ -2,4 +2,7 @@ This script creates a button on the top left of the screen on younow which allow
 
 ![Demo](https://github.com/Eddcapone/tampermonkey_scripts/blob/master/images/example.png)
 
-You need the browser addon "tampermonkey" to use this script.
+![Demo](https://github.com/Eddcapone/tampermonkey_scripts/blob/master/images/example2.png)
+
+# USAGE
+You need the browser addon "[tampermonkey](https://tampermonkey.net/)" to use this script.
